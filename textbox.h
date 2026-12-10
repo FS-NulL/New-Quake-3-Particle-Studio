@@ -8,7 +8,7 @@
 #include "label.h"
 
 /*
-Text is amended to the end of the string if any charector is recieved as a message
+Text is amended to the end of the string if any charector is received as a message
 unless the char is < 32, remember to terminatee the string and not allow any bounds errors
 
 have a RGBf forceRGB and bool useForceColor to allow user control of color
